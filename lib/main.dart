@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:studybuddy/home.dart';
-import 'package:studybuddy/settings.dart';
-import 'package:studybuddy/friends.dart';
+import 'package:studybuddy/screens/home_screen.dart';
+import 'package:studybuddy/screens/settings_screen.dart';
+import 'package:studybuddy/screens/friends_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -45,10 +45,6 @@ class _MainScaffoldState extends State<MainScaffold> {
       }; 
 
       return Scaffold(
-        appBar: AppBar(
-          title: Text(title),
-          backgroundColor: const Color(0xFFDED3C5),
-        ),
         body: page,
         bottomNavigationBar: NavigationBar(
           backgroundColor: const Color(0xFFE97868),

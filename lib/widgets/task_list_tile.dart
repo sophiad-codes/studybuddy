@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:studybuddy/task.dart';
+import 'package:studybuddy/models/task.dart';
 
 class TaskItem extends StatelessWidget {
   final Task task;
